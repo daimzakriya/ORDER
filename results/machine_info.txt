@@ -1,0 +1,8 @@
+Date        : 2026-12-01 13:27
+OS          : Windows 11 (10.0.26300)
+CPU         : 13th Gen Intel(R) Core(TM) i7-13700H
+RAM         : 15.7 GB
+Python      : CPython 3.14.7
+Timer       : time.perf_counter (resolution 1e-07 s)
+Recursion   : default limit 1000
+Process     : HIGH priority + Windows power throttling off (applied: True)

@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ORDER · Sorting Observatory</title>
+  <meta name="description" content="Watch six sorting algorithms think: the real Python code, line by line, measured for real.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%236d3fd8'/%3E%3Cstop offset='1' stop-color='%23ffd88a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%230a0d16'/%3E%3Cg fill='url(%23g)'%3E%3Crect x='6' y='18' width='4' height='8' rx='1.5'/%3E%3Crect x='12' y='13' width='4' height='13' rx='1.5'/%3E%3Crect x='18' y='9' width='4' height='17' rx='1.5'/%3E%3Crect x='24' y='5' width='4' height='21' rx='1.5'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===================================================== top bar -->
+  <header class="topbar glass">
+    <a class="brand" href="#/stage" aria-label="ORDER home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <defs><linearGradient id="bm" x1="0" x2="1"><stop offset="0" stop-color="#6d3fd8"/><stop offset=".55" stop-color="#ff6b8b"/><stop offset="1" stop-color="#ffd88a"/></linearGradient></defs>
+        <g fill="url(#bm)"><rect x="3" y="18" width="5" height="11" rx="2"/><rect x="10" y="12" width="5" height="17" rx="2"/><rect x="17" y="7" width="5" height="22" rx="2"/><rect x="24" y="2" width="5" height="27" rx="2"/></g>
+      </svg>
+      <span class="wordmark">ORDER</span>
+      <span class="brand-sub">Sorting Observatory</span>
+    </a>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#/stage" data-route="stage">Stage</a>
+      <a href="#/arena" data-route="arena">Arena</a>
+      <a href="#/lab" data-route="lab">Lab</a>
+      <span class="tab-ink" aria-hidden="true"></span>
+    </nav>
+    <div class="top-actions">
+      <button class="cmdk" id="cmdkBtn" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span>Search actions</span><kbd>Ctrl K</kbd>
+      </button>
+      <button class="icon-btn" id="soundBtn" type="button" aria-pressed="false" aria-label="Sonify comparisons">
+        <svg class="snd-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg>
+        <svg class="snd-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================================================== STAGE -->
+    <section class="view stage-view" id="view-stage" aria-label="Stage">
+      <aside class="rail rail-left glass">
+        <div class="rail-block">
+          <h2 class="eyebrow">Algorithm</h2>
+          <div class="algo-list" id="algoList" role="radiogroup" aria-label="Algorithm"></div>
+        </div>
+        <div class="rail-block">
+          <h2 class="eyebrow">Dataset</h2>
+          <div class="shape-grid" id="shapeGrid" role="radiogroup" aria-label="Dataset shape"></div>
+          <div class="field">
+            <div class="field-row"><label for="sizeRange">Elements</label><output id="sizeOut">32</output></div>
+            <input type="range" id="sizeRange" min="4" max="200" value="32" class="range">
+          </div>
+          <form class="custom" id="customForm" autocomplete="off">
+            <label class="sr" for="customInput">Your own numbers</label>
+            <input id="customInput" placeholder="Your numbers · 38 5 91 12 64" spellcheck="false">
+            <button type="submit" class="btn small">Load</button>
+          </form>
+          <p class="field-error" id="customError" role="alert"></p>
+        </div>
+        <div class="rail-block">
+          <h2 class="eyebrow">Legend</h2>
+          <div class="legend-mini" id="legendMini"></div>
+        </div>
+      </aside>
+
+      <div class="stage-main">
+        <div class="stage-head">
+          <div class="stage-title">
+            <div class="eyebrow" id="algoEyebrow">Divide &amp; conquer</div>
+            <h1 class="display" id="algoTitle">Quick Sort</h1>
+          </div>
+          <div class="complex-chips" id="complexChips"></div>
+        </div>
+        <div class="canvas-card glass">
+          <canvas id="stageCanvas" aria-label="Animated array"></canvas>
+          <div class="lens">
+            <div class="seg compact" id="colorSeg" role="radiogroup" aria-label="Colour mode">
+              <button type="button" data-v="spectrum" aria-pressed="true">Spectrum</button>
+              <button type="button" data-v="states" aria-pressed="false">States</button>
+            </div>
+            <div class="seg compact" id="viewSeg" role="radiogroup" aria-label="View">
+              <button type="button" data-v="bars" aria-pressed="true">Bars</button>
+              <button type="button" data-v="tree" aria-pressed="false" title="Available for Heap Sort" disabled>Heap tree</button>
+            </div>
+          </div>
+          <div class="canvas-loading" id="stageLoading"><span class="spinner"></span>Tracing the real code…</div>
+          <div class="done-banner" id="doneBanner" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>Verified by <code>is_sorted()</code></span>
+          </div>
+        </div>
+        <div class="narration" aria-live="polite">
+          <p id="narration">Press <kbd>Space</kbd> to play, or step with <kbd>←</kbd> <kbd>→</kbd>.</p>
+          <span id="narrMeta"></span>
+        </div>
+        <div class="dock glass">
+          <div class="transport">
+            <button class="icon-btn" id="btnReset" type="button" aria-label="Back to the start"><svg viewBox="0 0 24 24"><path d="M5 5v14M19 6 9 12l10 6z"/></svg></button>
+            <button class="icon-btn" id="btnBack" type="button" aria-label="Step back"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+            <button class="play" id="btnPlay" type="button" aria-label="Play">
+              <svg class="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              <svg class="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+            </button>
+            <button class="icon-btn" id="btnStep" type="button" aria-label="Step forward"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+            <button class="icon-btn" id="btnEnd" type="button" aria-label="Jump to the end"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 6l10 6-10 6z"/></svg></button>
+          </div>
+          <div class="timeline-wrap">
+            <canvas id="timeline" aria-label="Timeline: drag to scrub"></canvas>
+            <div class="timeline-meta"><span id="opLabel">op 0 / 0</span><span class="tl-key"><i style="background:#ff5d73"></i>compare<i style="background:#ffb454"></i>swap<i style="background:#36d6ff"></i>write</span></div>
+          </div>
+          <div class="speed">
+            <div class="seg compact" id="speedSeg" role="radiogroup" aria-label="Speed"></div>
+            <span class="speed-readout" id="speedOut">12 ops/s</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="rail rail-right glass">
+        <div class="code-head">
+          <div>
+            <div class="eyebrow">Live source</div>
+            <div class="code-file"><span>sorting_algorithms.py</span> <b id="fnName">quick_sort</b></div>
+          </div>
+          <span class="live-badge"><i></i>REAL CODE</span>
+        </div>
+        <div class="code" id="codeView" role="region" aria-label="Source code"></div>
+        <div class="inspector">
+          <div class="eyebrow">Locals</div>
+          <div class="locals" id="localsView"></div>
+        </div>
+        <div class="metrics" id="metricsView"></div>
+        <div class="depth" id="depthView"></div>
+      </aside>
+    </section>
+
+    <!-- ===================================================== ARENA -->
+    <section class="view arena-view" id="view-arena" aria-label="Arena" hidden>
+      <div class="view-head">
+        <div>
+          <div class="eyebrow">Arena · one dataset, six algorithms</div>
+          <h1 class="display">Watch order emerge</h1>
+          <p class="lede">Same array, one operation per tick each. Colour is value: a finished row is a perfect gradient.</p>
+        </div>
+        <div class="arena-controls glass">
+          <div class="seg compact" id="arenaShape" role="radiogroup" aria-label="Dataset"></div>
+          <div class="field inline"><label for="arenaSize">n</label><input type="range" id="arenaSize" class="range" min="8" max="150" value="64"><output id="arenaSizeOut">64</output></div>
+          <div class="seg compact" id="arenaSpeed" role="radiogroup" aria-label="Speed"></div>
+          <button class="btn ghost small" id="arenaShuffle" type="button">Shuffle</button>
+          <button class="btn primary small" id="arenaGo" type="button">Start race</button>
+        </div>
+      </div>
+      <div class="arena-body">
+        <div class="tracks glass"><canvas id="arenaCanvas" aria-label="Race tracks"></canvas></div>
+        <aside class="podium glass">
+          <div class="eyebrow">Leaderboard</div>
+          <ol class="board" id="board"></ol>
+          <div class="eyebrow mt">Work done</div>
+          <div class="work" id="work"></div>
+          <p class="note" id="arenaNote">Comparisons (solid) and moves (light) per algorithm.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================================================== LAB -->
+    <section class="view lab-view" id="view-lab" aria-label="Lab" hidden>
+      <div class="view-head">
+        <div>
+          <div class="eyebrow" id="labEyebrow">Lab · measured, not simulated</div>
+          <h1 class="display">The numbers behind the curves</h1>
+          <p class="lede">Every value below comes from our benchmark run: three timed runs per cell, each one checked with <code>is_sorted()</code>.</p>
+        </div>
+        <div class="stat-row" id="labStats"></div>
+      </div>
+      <div class="lab-grid">
+        <article class="card glass chart-card">
+          <header class="card-head">
+            <div><h2>Runtime vs array size</h2><p>Both axes logarithmic: slope 2 means O(n²), slope ≈1.1 means O(n log n).</p></div>
+            <div class="seg compact" id="labType" role="radiogroup" aria-label="Input type"></div>
+          </header>
+          <div class="chart-legend" id="chartLegend"></div>
+          <div class="chart-box" id="chartBox"><svg id="chart" role="img" aria-label="Runtime chart"></svg><div class="tip" id="chartTip" hidden></div></div>
+        </article>
+        <article class="card glass growth-card">
+          <header class="card-head"><div><h2>Multiply n by 10</h2><p>Theory: ×100 for n², ≈×13 for n log n, ×10 for n. Rows are coloured by the fitted exponent.</p></div></header>
+          <div class="growth" id="growth"></div>
+          <div class="growth-key"><span class="k sq">≈ ×100 · n²</span><span class="k nl">≈ ×13 · n log n</span><span class="k li">≈ ×10 · n</span><span class="k na">no time</span></div>
+        </article>
+        <article class="card glass predict-card">
+          <header class="card-head"><div><h2>Predict</h2><p>Power-law fit to our measurements (n ≥ 1,000) and extrapolated.</p></div><output class="big-out" id="predOut">n = 1,000,000</output></header>
+          <input type="range" id="predRange" class="range" min="2" max="9" step="0.01" value="6" aria-label="Array size to predict">
+          <div class="pred" id="pred"></div>
+        </article>
+        <article class="card glass probe-card">
+          <header class="card-head"><div><h2>Recursion probe</h2><p>Runs our real <code>quick_sort</code> on a <em>sorted</em> array in a fresh Python process.</p></div></header>
+          <div class="probe-row">
+            <div class="field grow"><div class="field-row"><label for="probeRange">Sorted elements</label><output id="probeOut">1,200</output></div>
+              <input type="range" id="probeRange" class="range" min="100" max="3000" step="50" value="1200"></div>
+            <button class="btn primary" id="probeBtn" type="button">Run it</button>
+          </div>
+          <div class="depth-meter" id="probeMeter"><div class="fill"></div><div class="limit"><span>Python limit 1,000</span></div></div>
+          <p class="probe-result" id="probeResult" aria-live="polite">Needs ≈ n nested calls: every pivot is the largest value.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================== intro -->
+  <div class="intro" id="intro">
+    <canvas id="introCanvas" aria-hidden="true"></canvas>
+    <div class="intro-content">
+      <div class="eyebrow">Design &amp; Analysis of Algorithms · Assignment 1</div>
+      <h1 class="intro-title" aria-label="ORDER"><span>O</span><span>R</span><span>D</span><span>E</span><span>R</span></h1>
+      <p class="intro-tag">Watch six sorting algorithms think: our real Python code, line by line, measured for real.</p>
+      <div class="intro-cta">
+        <button class="btn primary" data-go="stage" type="button">Enter the Stage</button>
+        <button class="btn ghost" data-go="arena" type="button">Start a race</button>
+        <button class="btn ghost" data-go="lab" type="button">Open the Lab</button>
+      </div>
+      <div class="intro-hint"><kbd>Enter</kbd> to begin</div>
+    </div>
+  </div>
+
+  <!-- ===================================================== command palette -->
+  <div class="palette-backdrop" id="palette" hidden>
+    <div class="palette glass" role="dialog" aria-modal="true" aria-label="Command palette">
+      <div class="palette-input">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="paletteInput" placeholder="Type a command or search…" aria-label="Command" autocomplete="off">
+        <kbd>Esc</kbd>
+      </div>
+      <ul id="paletteList" role="listbox"></ul>
+    </div>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,428 @@
+Date        : 2026-12-01 12:15
+OS          : Windows 11 (10.0.26300)
+CPU         : 13th Gen Intel(R) Core(TM) i7-13700H
+RAM         : 15.7 GB
+Python      : CPython 3.14.7
+Timer       : time.perf_counter (resolution 1e-07 s)
+Recursion   : default limit 1000
+Process     : HIGH priority + Windows power throttling off (applied: True)
+
+[   0.0 min] random  n=100     run 1/3 Insertion        0.133 ms   is_sorted=True
+[   0.0 min] random  n=100     run 1/3 Bubble           0.228 ms   is_sorted=True
+[   0.0 min] random  n=100     run 1/3 Selection        0.123 ms   is_sorted=True
+[   0.0 min] random  n=100     run 1/3 Merge            0.078 ms   is_sorted=True
+[   0.0 min] random  n=100     run 1/3 Quick            0.038 ms   is_sorted=True
+[   0.0 min] random  n=100     run 1/3 Heap             0.080 ms   is_sorted=True
+[   0.0 min] random  n=100     run 2/3 Insertion        0.114 ms   is_sorted=True
+[   0.0 min] random  n=100     run 2/3 Bubble           0.220 ms   is_sorted=True
+[   0.0 min] random  n=100     run 2/3 Selection        0.108 ms   is_sorted=True
+[   0.0 min] random  n=100     run 2/3 Merge            0.078 ms   is_sorted=True
+[   0.0 min] random  n=100     run 2/3 Quick            0.040 ms   is_sorted=True
+[   0.0 min] random  n=100     run 2/3 Heap             0.081 ms   is_sorted=True
+[   0.0 min] random  n=100     run 3/3 Insertion        0.111 ms   is_sorted=True
+[   0.0 min] random  n=100     run 3/3 Bubble           0.212 ms   is_sorted=True
+[   0.0 min] random  n=100     run 3/3 Selection        0.117 ms   is_sorted=True
+[   0.0 min] random  n=100     run 3/3 Merge            0.080 ms   is_sorted=True
+[   0.0 min] random  n=100     run 3/3 Quick            0.039 ms   is_sorted=True
+[   0.0 min] random  n=100     run 3/3 Heap             0.083 ms   is_sorted=True
+[   0.0 min] random  n=500     run 1/3 Insertion        2.835 ms   is_sorted=True
+[   0.0 min] random  n=500     run 1/3 Bubble           5.994 ms   is_sorted=True
+[   0.0 min] random  n=500     run 1/3 Selection        2.743 ms   is_sorted=True
+[   0.0 min] random  n=500     run 1/3 Merge            0.454 ms   is_sorted=True
+[   0.0 min] random  n=500     run 1/3 Quick            0.225 ms   is_sorted=True
+[   0.0 min] random  n=500     run 1/3 Heap             0.538 ms   is_sorted=True
+[   0.0 min] random  n=500     run 2/3 Insertion        4.335 ms   is_sorted=True
+[   0.0 min] random  n=500     run 2/3 Bubble           5.865 ms   is_sorted=True
+[   0.0 min] random  n=500     run 2/3 Selection        2.788 ms   is_sorted=True
+[   0.0 min] random  n=500     run 2/3 Merge            0.454 ms   is_sorted=True
+[   0.0 min] random  n=500     run 2/3 Quick            0.257 ms   is_sorted=True
+[   0.1 min] random  n=500     run 2/3 Heap             0.527 ms   is_sorted=True
+[   0.1 min] random  n=500     run 3/3 Insertion        2.763 ms   is_sorted=True
+[   0.1 min] random  n=500     run 3/3 Bubble           6.401 ms   is_sorted=True
+[   0.1 min] random  n=500     run 3/3 Selection        2.819 ms   is_sorted=True
+[   0.1 min] random  n=500     run 3/3 Merge            0.464 ms   is_sorted=True
+[   0.1 min] random  n=500     run 3/3 Quick            0.246 ms   is_sorted=True
+[   0.1 min] random  n=500     run 3/3 Heap             0.520 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 1/3 Insertion       12.763 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 1/3 Bubble          26.841 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 1/3 Selection       12.359 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 1/3 Merge            0.998 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 1/3 Quick            0.596 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 1/3 Heap             1.267 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 2/3 Insertion       12.623 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 2/3 Bubble          27.700 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 2/3 Selection       12.738 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 2/3 Merge            1.018 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 2/3 Quick            0.561 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 2/3 Heap             1.294 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 3/3 Insertion       12.236 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 3/3 Bubble          27.277 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 3/3 Selection       12.600 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 3/3 Merge            1.003 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 3/3 Quick            0.539 ms   is_sorted=True
+[   0.1 min] random  n=1,000   run 3/3 Heap             1.256 ms   is_sorted=True
+[   0.1 min] random  n=5,000   run 1/3 Insertion      407.172 ms   is_sorted=True
+[   0.1 min] random  n=5,000   run 1/3 Bubble         900.229 ms   is_sorted=True
+[   0.1 min] random  n=5,000   run 1/3 Selection      374.734 ms   is_sorted=True
+[   0.1 min] random  n=5,000   run 1/3 Merge            8.377 ms   is_sorted=True
+[   0.1 min] random  n=5,000   run 1/3 Quick            4.768 ms   is_sorted=True
+[   0.1 min] random  n=5,000   run 1/3 Heap            10.594 ms   is_sorted=True
+[   0.1 min] random  n=5,000   run 2/3 Insertion      333.776 ms   is_sorted=True
+[   0.2 min] random  n=5,000   run 2/3 Bubble         746.771 ms   is_sorted=True
+[   0.2 min] random  n=5,000   run 2/3 Selection      337.188 ms   is_sorted=True
+[   0.2 min] random  n=5,000   run 2/3 Merge            7.491 ms   is_sorted=True
+[   0.2 min] random  n=5,000   run 2/3 Quick            3.396 ms   is_sorted=True
+[   0.2 min] random  n=5,000   run 2/3 Heap            10.147 ms   is_sorted=True
+[   0.2 min] random  n=5,000   run 3/3 Insertion      366.505 ms   is_sorted=True
+[   0.2 min] random  n=5,000   run 3/3 Bubble         774.614 ms   is_sorted=True
+[   0.2 min] random  n=5,000   run 3/3 Selection      310.958 ms   is_sorted=True
+[   0.2 min] random  n=5,000   run 3/3 Merge            6.475 ms   is_sorted=True
+[   0.2 min] random  n=5,000   run 3/3 Quick            3.377 ms   is_sorted=True
+[   0.2 min] random  n=5,000   run 3/3 Heap             8.571 ms   is_sorted=True
+[   0.2 min] random  n=10,000  run 1/3 Insertion    1,425.586 ms   is_sorted=True
+[   0.3 min] random  n=10,000  run 1/3 Bubble       3,151.703 ms   is_sorted=True
+[   0.3 min] random  n=10,000  run 1/3 Selection    1,240.017 ms   is_sorted=True
+[   0.3 min] random  n=10,000  run 1/3 Merge           14.551 ms   is_sorted=True
+[   0.3 min] random  n=10,000  run 1/3 Quick            7.359 ms   is_sorted=True
+[   0.3 min] random  n=10,000  run 1/3 Heap            18.663 ms   is_sorted=True
+[   0.3 min] random  n=10,000  run 2/3 Insertion    1,355.091 ms   is_sorted=True
+[   0.4 min] random  n=10,000  run 2/3 Bubble       3,155.329 ms   is_sorted=True
+[   0.4 min] random  n=10,000  run 2/3 Selection    1,261.426 ms   is_sorted=True
+[   0.4 min] random  n=10,000  run 2/3 Merge           14.508 ms   is_sorted=True
+[   0.4 min] random  n=10,000  run 2/3 Quick            8.154 ms   is_sorted=True
+[   0.4 min] random  n=10,000  run 2/3 Heap            25.851 ms   is_sorted=True
+[   0.4 min] random  n=10,000  run 3/3 Insertion    1,471.754 ms   is_sorted=True
+[   0.5 min] random  n=10,000  run 3/3 Bubble       3,299.333 ms   is_sorted=True
+[   0.5 min] random  n=10,000  run 3/3 Selection    1,507.471 ms   is_sorted=True
+[   0.5 min] random  n=10,000  run 3/3 Merge           22.726 ms   is_sorted=True
+[   0.5 min] random  n=10,000  run 3/3 Quick            7.298 ms   is_sorted=True
+[   0.5 min] random  n=10,000  run 3/3 Heap            18.323 ms   is_sorted=True
+[   1.2 min] random  n=50,000  run 1/3 Insertion   38,443.616 ms   is_sorted=True
+[   2.5 min] random  n=50,000  run 1/3 Bubble      79,173.318 ms   is_sorted=True
+[   3.0 min] random  n=50,000  run 1/3 Selection   33,159.684 ms   is_sorted=True
+[   3.1 min] random  n=50,000  run 1/3 Merge           90.488 ms   is_sorted=True
+[   3.1 min] random  n=50,000  run 1/3 Quick           49.190 ms   is_sorted=True
+[   3.1 min] random  n=50,000  run 1/3 Heap           129.457 ms   is_sorted=True
+[   3.7 min] random  n=50,000  run 2/3 Insertion   36,115.499 ms   is_sorted=True
+[   5.0 min] random  n=50,000  run 2/3 Bubble      79,067.952 ms   is_sorted=True
+[   5.5 min] random  n=50,000  run 2/3 Selection   31,566.332 ms   is_sorted=True
+[   5.5 min] random  n=50,000  run 2/3 Merge           86.897 ms   is_sorted=True
+[   5.5 min] random  n=50,000  run 2/3 Quick           50.128 ms   is_sorted=True
+[   5.5 min] random  n=50,000  run 2/3 Heap           111.090 ms   is_sorted=True
+[   6.1 min] random  n=50,000  run 3/3 Insertion   34,269.076 ms   is_sorted=True
+[   7.4 min] random  n=50,000  run 3/3 Bubble      77,315.442 ms   is_sorted=True
+[   7.9 min] random  n=50,000  run 3/3 Selection   31,016.870 ms   is_sorted=True
+[   7.9 min] random  n=50,000  run 3/3 Merge           87.705 ms   is_sorted=True
+[   7.9 min] random  n=50,000  run 3/3 Quick           48.378 ms   is_sorted=True
+[   7.9 min] random  n=50,000  run 3/3 Heap           112.469 ms   is_sorted=True
+[  10.2 min] random  n=100,000 run 1/3 Insertion  137,748.314 ms   is_sorted=True
+[  15.4 min] random  n=100,000 run 1/3 Bubble             DNF      stopped after 300 s
+[  17.5 min] random  n=100,000 run 1/3 Selection  127,012.394 ms   is_sorted=True
+[  17.5 min] random  n=100,000 run 1/3 Merge          183.891 ms   is_sorted=True
+[  17.5 min] random  n=100,000 run 1/3 Quick           98.137 ms   is_sorted=True
+[  17.5 min] random  n=100,000 run 1/3 Heap           247.881 ms   is_sorted=True
+[  19.8 min] random  n=100,000 run 2/3 Insertion  135,752.125 ms   is_sorted=True
+[  19.8 min] random  n=100,000 run 2/3 Bubble             DNF      not run: a run already exceeded 300 s at n=100000
+[  21.9 min] random  n=100,000 run 2/3 Selection  126,315.872 ms   is_sorted=True
+[  21.9 min] random  n=100,000 run 2/3 Merge          185.374 ms   is_sorted=True
+[  21.9 min] random  n=100,000 run 2/3 Quick           97.920 ms   is_sorted=True
+[  21.9 min] random  n=100,000 run 2/3 Heap           247.229 ms   is_sorted=True
+[  24.2 min] random  n=100,000 run 3/3 Insertion  137,835.559 ms   is_sorted=True
+[  24.2 min] random  n=100,000 run 3/3 Bubble             DNF      not run: a run already exceeded 300 s at n=100000
+[  26.3 min] random  n=100,000 run 3/3 Selection  125,828.335 ms   is_sorted=True
+[  26.3 min] random  n=100,000 run 3/3 Merge          188.123 ms   is_sorted=True
+[  26.3 min] random  n=100,000 run 3/3 Quick          101.283 ms   is_sorted=True
+[  26.3 min] random  n=100,000 run 3/3 Heap           245.810 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 1/3 Insertion        0.008 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 1/3 Bubble           0.006 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 1/3 Selection        0.102 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 1/3 Merge            0.079 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 1/3 Quick            0.255 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 1/3 Heap             0.087 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 2/3 Insertion        0.008 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 2/3 Bubble           0.006 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 2/3 Selection        0.104 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 2/3 Merge            0.069 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 2/3 Quick            0.234 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 2/3 Heap             0.088 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 3/3 Insertion        0.008 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 3/3 Bubble           0.007 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 3/3 Selection        0.101 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 3/3 Merge            0.069 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 3/3 Quick            0.224 ms   is_sorted=True
+[  26.3 min] sorted  n=100     run 3/3 Heap             0.089 ms   is_sorted=True
+[  26.3 min] sorted  n=500     run 1/3 Insertion        0.031 ms   is_sorted=True
+[  26.3 min] sorted  n=500     run 1/3 Bubble           0.018 ms   is_sorted=True
+[  26.3 min] sorted  n=500     run 1/3 Selection        3.096 ms   is_sorted=True
+[  26.3 min] sorted  n=500     run 1/3 Merge            0.413 ms   is_sorted=True
+[  26.3 min] sorted  n=500     run 1/3 Quick            5.938 ms   is_sorted=True
+[  26.3 min] sorted  n=500     run 1/3 Heap             0.553 ms   is_sorted=True
+[  26.3 min] sorted  n=500     run 2/3 Insertion        0.032 ms   is_sorted=True
+[  26.3 min] sorted  n=500     run 2/3 Bubble           0.020 ms   is_sorted=True
+[  26.4 min] sorted  n=500     run 2/3 Selection        2.553 ms   is_sorted=True
+[  26.4 min] sorted  n=500     run 2/3 Merge            0.480 ms   is_sorted=True
+[  26.4 min] sorted  n=500     run 2/3 Quick            6.058 ms   is_sorted=True
+[  26.4 min] sorted  n=500     run 2/3 Heap             0.571 ms   is_sorted=True
+[  26.4 min] sorted  n=500     run 3/3 Insertion        0.030 ms   is_sorted=True
+[  26.4 min] sorted  n=500     run 3/3 Bubble           0.018 ms   is_sorted=True
+[  26.4 min] sorted  n=500     run 3/3 Selection        2.553 ms   is_sorted=True
+[  26.4 min] sorted  n=500     run 3/3 Merge            0.406 ms   is_sorted=True
+[  26.4 min] sorted  n=500     run 3/3 Quick            6.049 ms   is_sorted=True
+[  26.4 min] sorted  n=500     run 3/3 Heap             0.589 ms   is_sorted=True
+[  26.4 min] sorted  n=1,000   run 1/3 Insertion        0.058 ms   is_sorted=True
+[  26.4 min] sorted  n=1,000   run 1/3 Bubble           0.034 ms   is_sorted=True
+[  26.4 min] sorted  n=1,000   run 1/3 Selection       12.502 ms   is_sorted=True
+[  26.4 min] sorted  n=1,000   run 1/3 Merge            0.865 ms   is_sorted=True
+[  26.4 min] sorted  n=1,000   run 1/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  26.4 min] sorted  n=1,000   run 1/3 Heap             1.929 ms   is_sorted=True
+[  26.4 min] sorted  n=1,000   run 2/3 Insertion        0.059 ms   is_sorted=True
+[  26.4 min] sorted  n=1,000   run 2/3 Bubble           0.034 ms   is_sorted=True
+[  26.4 min] sorted  n=1,000   run 2/3 Selection       11.210 ms   is_sorted=True
+[  26.4 min] sorted  n=1,000   run 2/3 Merge            0.882 ms   is_sorted=True
+[  26.4 min] sorted  n=1,000   run 2/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  26.4 min] sorted  n=1,000   run 2/3 Heap             1.341 ms   is_sorted=True
+[  26.4 min] sorted  n=1,000   run 3/3 Insertion        0.058 ms   is_sorted=True
+[  26.4 min] sorted  n=1,000   run 3/3 Bubble           0.035 ms   is_sorted=True
+[  26.4 min] sorted  n=1,000   run 3/3 Selection       14.873 ms   is_sorted=True
+[  26.4 min] sorted  n=1,000   run 3/3 Merge            0.869 ms   is_sorted=True
+[  26.4 min] sorted  n=1,000   run 3/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  26.4 min] sorted  n=1,000   run 3/3 Heap             1.261 ms   is_sorted=True
+[  26.4 min] sorted  n=5,000   run 1/3 Insertion        0.284 ms   is_sorted=True
+[  26.4 min] sorted  n=5,000   run 1/3 Bubble           0.156 ms   is_sorted=True
+[  26.4 min] sorted  n=5,000   run 1/3 Selection      313.170 ms   is_sorted=True
+[  26.4 min] sorted  n=5,000   run 1/3 Merge            5.581 ms   is_sorted=True
+[  26.4 min] sorted  n=5,000   run 1/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  26.4 min] sorted  n=5,000   run 1/3 Heap             9.582 ms   is_sorted=True
+[  26.4 min] sorted  n=5,000   run 2/3 Insertion        0.289 ms   is_sorted=True
+[  26.4 min] sorted  n=5,000   run 2/3 Bubble           0.165 ms   is_sorted=True
+[  26.4 min] sorted  n=5,000   run 2/3 Selection      326.336 ms   is_sorted=True
+[  26.4 min] sorted  n=5,000   run 2/3 Merge            5.291 ms   is_sorted=True
+[  26.4 min] sorted  n=5,000   run 2/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  26.4 min] sorted  n=5,000   run 2/3 Heap             8.184 ms   is_sorted=True
+[  26.4 min] sorted  n=5,000   run 3/3 Insertion        0.335 ms   is_sorted=True
+[  26.4 min] sorted  n=5,000   run 3/3 Bubble           0.161 ms   is_sorted=True
+[  26.4 min] sorted  n=5,000   run 3/3 Selection      320.690 ms   is_sorted=True
+[  26.4 min] sorted  n=5,000   run 3/3 Merge            5.225 ms   is_sorted=True
+[  26.4 min] sorted  n=5,000   run 3/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  26.4 min] sorted  n=5,000   run 3/3 Heap             8.467 ms   is_sorted=True
+[  26.4 min] sorted  n=10,000  run 1/3 Insertion        0.570 ms   is_sorted=True
+[  26.4 min] sorted  n=10,000  run 1/3 Bubble           0.337 ms   is_sorted=True
+[  26.5 min] sorted  n=10,000  run 1/3 Selection    1,245.887 ms   is_sorted=True
+[  26.5 min] sorted  n=10,000  run 1/3 Merge           13.119 ms   is_sorted=True
+[  26.5 min] sorted  n=10,000  run 1/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  26.5 min] sorted  n=10,000  run 1/3 Heap            20.309 ms   is_sorted=True
+[  26.5 min] sorted  n=10,000  run 2/3 Insertion        0.655 ms   is_sorted=True
+[  26.5 min] sorted  n=10,000  run 2/3 Bubble           0.349 ms   is_sorted=True
+[  26.5 min] sorted  n=10,000  run 2/3 Selection    1,322.205 ms   is_sorted=True
+[  26.5 min] sorted  n=10,000  run 2/3 Merge           13.579 ms   is_sorted=True
+[  26.5 min] sorted  n=10,000  run 2/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  26.5 min] sorted  n=10,000  run 2/3 Heap            20.796 ms   is_sorted=True
+[  26.5 min] sorted  n=10,000  run 3/3 Insertion        0.567 ms   is_sorted=True
+[  26.5 min] sorted  n=10,000  run 3/3 Bubble           0.313 ms   is_sorted=True
+[  26.5 min] sorted  n=10,000  run 3/3 Selection    1,268.980 ms   is_sorted=True
+[  26.5 min] sorted  n=10,000  run 3/3 Merge           11.277 ms   is_sorted=True
+[  26.6 min] sorted  n=10,000  run 3/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  26.6 min] sorted  n=10,000  run 3/3 Heap            22.363 ms   is_sorted=True
+[  26.6 min] sorted  n=50,000  run 1/3 Insertion        2.892 ms   is_sorted=True
+[  26.6 min] sorted  n=50,000  run 1/3 Bubble           1.564 ms   is_sorted=True
+[  27.1 min] sorted  n=50,000  run 1/3 Selection   30,905.035 ms   is_sorted=True
+[  27.1 min] sorted  n=50,000  run 1/3 Merge           73.071 ms   is_sorted=True
+[  27.1 min] sorted  n=50,000  run 1/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  27.1 min] sorted  n=50,000  run 1/3 Heap           120.387 ms   is_sorted=True
+[  27.1 min] sorted  n=50,000  run 2/3 Insertion        2.791 ms   is_sorted=True
+[  27.1 min] sorted  n=50,000  run 2/3 Bubble           1.617 ms   is_sorted=True
+[  27.7 min] sorted  n=50,000  run 2/3 Selection   31,080.941 ms   is_sorted=True
+[  27.7 min] sorted  n=50,000  run 2/3 Merge           79.110 ms   is_sorted=True
+[  27.7 min] sorted  n=50,000  run 2/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  27.7 min] sorted  n=50,000  run 2/3 Heap           116.104 ms   is_sorted=True
+[  27.7 min] sorted  n=50,000  run 3/3 Insertion        2.774 ms   is_sorted=True
+[  27.7 min] sorted  n=50,000  run 3/3 Bubble           1.535 ms   is_sorted=True
+[  28.2 min] sorted  n=50,000  run 3/3 Selection   31,297.884 ms   is_sorted=True
+[  28.2 min] sorted  n=50,000  run 3/3 Merge           70.302 ms   is_sorted=True
+[  28.3 min] sorted  n=50,000  run 3/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  28.3 min] sorted  n=50,000  run 3/3 Heap           116.889 ms   is_sorted=True
+[  28.3 min] sorted  n=100,000 run 1/3 Insertion        6.078 ms   is_sorted=True
+[  28.3 min] sorted  n=100,000 run 1/3 Bubble           3.097 ms   is_sorted=True
+[  30.6 min] sorted  n=100,000 run 1/3 Selection  136,934.121 ms   is_sorted=True
+[  30.6 min] sorted  n=100,000 run 1/3 Merge          158.551 ms   is_sorted=True
+[  30.7 min] sorted  n=100,000 run 1/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  30.7 min] sorted  n=100,000 run 1/3 Heap           253.407 ms   is_sorted=True
+[  30.7 min] sorted  n=100,000 run 2/3 Insertion        5.840 ms   is_sorted=True
+[  30.7 min] sorted  n=100,000 run 2/3 Bubble           3.217 ms   is_sorted=True
+[  32.9 min] sorted  n=100,000 run 2/3 Selection  130,426.185 ms   is_sorted=True
+[  32.9 min] sorted  n=100,000 run 2/3 Merge          151.245 ms   is_sorted=True
+[  33.0 min] sorted  n=100,000 run 2/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  33.0 min] sorted  n=100,000 run 2/3 Heap           252.237 ms   is_sorted=True
+[  33.0 min] sorted  n=100,000 run 3/3 Insertion        5.576 ms   is_sorted=True
+[  33.0 min] sorted  n=100,000 run 3/3 Bubble           3.182 ms   is_sorted=True
+[  35.2 min] sorted  n=100,000 run 3/3 Selection  132,125.571 ms   is_sorted=True
+[  35.2 min] sorted  n=100,000 run 3/3 Merge          170.752 ms   is_sorted=True
+[  35.3 min] sorted  n=100,000 run 3/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  35.3 min] sorted  n=100,000 run 3/3 Heap           251.746 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 1/3 Insertion        0.233 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 1/3 Bubble           0.276 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 1/3 Selection        0.108 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 1/3 Merge            0.073 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 1/3 Quick            0.161 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 1/3 Heap             0.081 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 2/3 Insertion        0.221 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 2/3 Bubble           0.274 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 2/3 Selection        0.108 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 2/3 Merge            0.072 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 2/3 Quick            0.180 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 2/3 Heap             0.074 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 3/3 Insertion        0.255 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 3/3 Bubble           0.269 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 3/3 Selection        0.103 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 3/3 Merge            0.068 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 3/3 Quick            0.170 ms   is_sorted=True
+[  35.3 min] reverse n=100     run 3/3 Heap             0.079 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 1/3 Insertion        5.656 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 1/3 Bubble           7.379 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 1/3 Selection        2.936 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 1/3 Merge            0.398 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 1/3 Quick            3.853 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 1/3 Heap             0.470 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 2/3 Insertion        5.861 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 2/3 Bubble           8.443 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 2/3 Selection        2.922 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 2/3 Merge            0.520 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 2/3 Quick            4.990 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 2/3 Heap             0.640 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 3/3 Insertion        7.181 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 3/3 Bubble           9.160 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 3/3 Selection        3.595 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 3/3 Merge            0.530 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 3/3 Quick            5.109 ms   is_sorted=True
+[  35.3 min] reverse n=500     run 3/3 Heap             0.630 ms   is_sorted=True
+[  35.3 min] reverse n=1,000   run 1/3 Insertion       27.991 ms   is_sorted=True
+[  35.3 min] reverse n=1,000   run 1/3 Bubble          38.675 ms   is_sorted=True
+[  35.3 min] reverse n=1,000   run 1/3 Selection       14.837 ms   is_sorted=True
+[  35.3 min] reverse n=1,000   run 1/3 Merge            0.893 ms   is_sorted=True
+[  35.3 min] reverse n=1,000   run 1/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  35.3 min] reverse n=1,000   run 1/3 Heap             1.131 ms   is_sorted=True
+[  35.3 min] reverse n=1,000   run 2/3 Insertion       24.852 ms   is_sorted=True
+[  35.3 min] reverse n=1,000   run 2/3 Bubble          36.245 ms   is_sorted=True
+[  35.3 min] reverse n=1,000   run 2/3 Selection       13.137 ms   is_sorted=True
+[  35.3 min] reverse n=1,000   run 2/3 Merge            0.897 ms   is_sorted=True
+[  35.3 min] reverse n=1,000   run 2/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  35.3 min] reverse n=1,000   run 2/3 Heap             1.493 ms   is_sorted=True
+[  35.3 min] reverse n=1,000   run 3/3 Insertion       27.684 ms   is_sorted=True
+[  35.3 min] reverse n=1,000   run 3/3 Bubble          38.649 ms   is_sorted=True
+[  35.3 min] reverse n=1,000   run 3/3 Selection       14.837 ms   is_sorted=True
+[  35.4 min] reverse n=1,000   run 3/3 Merge            1.154 ms   is_sorted=True
+[  35.4 min] reverse n=1,000   run 3/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  35.4 min] reverse n=1,000   run 3/3 Heap             1.424 ms   is_sorted=True
+[  35.4 min] reverse n=5,000   run 1/3 Insertion      730.870 ms   is_sorted=True
+[  35.4 min] reverse n=5,000   run 1/3 Bubble       1,004.099 ms   is_sorted=True
+[  35.4 min] reverse n=5,000   run 1/3 Selection      373.619 ms   is_sorted=True
+[  35.4 min] reverse n=5,000   run 1/3 Merge            5.214 ms   is_sorted=True
+[  35.4 min] reverse n=5,000   run 1/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  35.4 min] reverse n=5,000   run 1/3 Heap             7.686 ms   is_sorted=True
+[  35.4 min] reverse n=5,000   run 2/3 Insertion      726.756 ms   is_sorted=True
+[  35.4 min] reverse n=5,000   run 2/3 Bubble       1,038.314 ms   is_sorted=True
+[  35.4 min] reverse n=5,000   run 2/3 Selection      369.273 ms   is_sorted=True
+[  35.4 min] reverse n=5,000   run 2/3 Merge            5.329 ms   is_sorted=True
+[  35.4 min] reverse n=5,000   run 2/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  35.4 min] reverse n=5,000   run 2/3 Heap             7.933 ms   is_sorted=True
+[  35.5 min] reverse n=5,000   run 3/3 Insertion      662.004 ms   is_sorted=True
+[  35.5 min] reverse n=5,000   run 3/3 Bubble         971.443 ms   is_sorted=True
+[  35.5 min] reverse n=5,000   run 3/3 Selection      341.115 ms   is_sorted=True
+[  35.5 min] reverse n=5,000   run 3/3 Merge            5.617 ms   is_sorted=True
+[  35.5 min] reverse n=5,000   run 3/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  35.5 min] reverse n=5,000   run 3/3 Heap             7.348 ms   is_sorted=True
+[  35.5 min] reverse n=10,000  run 1/3 Insertion    2,681.758 ms   is_sorted=True
+[  35.6 min] reverse n=10,000  run 1/3 Bubble       3,980.355 ms   is_sorted=True
+[  35.6 min] reverse n=10,000  run 1/3 Selection    1,421.219 ms   is_sorted=True
+[  35.6 min] reverse n=10,000  run 1/3 Merge           14.905 ms   is_sorted=True
+[  35.6 min] reverse n=10,000  run 1/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  35.6 min] reverse n=10,000  run 1/3 Heap            20.132 ms   is_sorted=True
+[  35.7 min] reverse n=10,000  run 2/3 Insertion    2,917.388 ms   is_sorted=True
+[  35.8 min] reverse n=10,000  run 2/3 Bubble       4,179.748 ms   is_sorted=True
+[  35.8 min] reverse n=10,000  run 2/3 Selection    1,533.831 ms   is_sorted=True
+[  35.8 min] reverse n=10,000  run 2/3 Merge           14.800 ms   is_sorted=True
+[  35.8 min] reverse n=10,000  run 2/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  35.8 min] reverse n=10,000  run 2/3 Heap            16.653 ms   is_sorted=True
+[  35.9 min] reverse n=10,000  run 3/3 Insertion    3,004.430 ms   is_sorted=True
+[  35.9 min] reverse n=10,000  run 3/3 Bubble       4,371.390 ms   is_sorted=True
+[  36.0 min] reverse n=10,000  run 3/3 Selection    1,522.222 ms   is_sorted=True
+[  36.0 min] reverse n=10,000  run 3/3 Merge           14.044 ms   is_sorted=True
+[  36.0 min] reverse n=10,000  run 3/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  36.0 min] reverse n=10,000  run 3/3 Heap            20.471 ms   is_sorted=True
+[  37.1 min] reverse n=50,000  run 1/3 Insertion   70,727.075 ms   is_sorted=True
+[  38.8 min] reverse n=50,000  run 1/3 Bubble      97,421.693 ms   is_sorted=True
+[  39.3 min] reverse n=50,000  run 1/3 Selection   33,357.500 ms   is_sorted=True
+[  39.3 min] reverse n=50,000  run 1/3 Merge           70.294 ms   is_sorted=True
+[  39.4 min] reverse n=50,000  run 1/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  39.4 min] reverse n=50,000  run 1/3 Heap           106.363 ms   is_sorted=True
+[  40.5 min] reverse n=50,000  run 2/3 Insertion   67,711.466 ms   is_sorted=True
+[  42.1 min] reverse n=50,000  run 2/3 Bubble      95,793.387 ms   is_sorted=True
+[  42.7 min] reverse n=50,000  run 2/3 Selection   33,949.531 ms   is_sorted=True
+[  42.7 min] reverse n=50,000  run 2/3 Merge           73.638 ms   is_sorted=True
+[  42.7 min] reverse n=50,000  run 2/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  42.7 min] reverse n=50,000  run 2/3 Heap           108.478 ms   is_sorted=True
+[  43.8 min] reverse n=50,000  run 3/3 Insertion   67,635.193 ms   is_sorted=True
+[  45.5 min] reverse n=50,000  run 3/3 Bubble      98,660.643 ms   is_sorted=True
+[  46.0 min] reverse n=50,000  run 3/3 Selection   33,095.091 ms   is_sorted=True
+[  46.0 min] reverse n=50,000  run 3/3 Merge           68.128 ms   is_sorted=True
+[  46.1 min] reverse n=50,000  run 3/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  46.1 min] reverse n=50,000  run 3/3 Heap           114.802 ms   is_sorted=True
+[  50.5 min] reverse n=100,000 run 1/3 Insertion  267,597.664 ms   is_sorted=True
+[  55.7 min] reverse n=100,000 run 1/3 Bubble             DNF      stopped after 300 s
+[  58.0 min] reverse n=100,000 run 1/3 Selection  136,202.390 ms   is_sorted=True
+[  58.0 min] reverse n=100,000 run 1/3 Merge          158.160 ms   is_sorted=True
+[  58.0 min] reverse n=100,000 run 1/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  58.0 min] reverse n=100,000 run 1/3 Heap           232.563 ms   is_sorted=True
+[  62.6 min] reverse n=100,000 run 2/3 Insertion  270,944.236 ms   is_sorted=True
+[  62.6 min] reverse n=100,000 run 2/3 Bubble             DNF      not run: a run already exceeded 300 s at n=100000
+[  64.8 min] reverse n=100,000 run 2/3 Selection  135,213.880 ms   is_sorted=True
+[  64.8 min] reverse n=100,000 run 2/3 Merge          149.679 ms   is_sorted=True
+[  64.9 min] reverse n=100,000 run 2/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  64.9 min] reverse n=100,000 run 2/3 Heap           229.752 ms   is_sorted=True
+[  69.4 min] reverse n=100,000 run 3/3 Insertion  271,071.485 ms   is_sorted=True
+[  69.4 min] reverse n=100,000 run 3/3 Bubble             DNF      not run: a run already exceeded 300 s at n=100000
+[  71.7 min] reverse n=100,000 run 3/3 Selection  134,986.611 ms   is_sorted=True
+[  71.7 min] reverse n=100,000 run 3/3 Merge          148.931 ms   is_sorted=True
+[  71.7 min] reverse n=100,000 run 3/3 Quick            CRASH      RecursionError: maximum recursion depth exceeded
+[  71.7 min] reverse n=100,000 run 3/3 Heap           222.271 ms   is_sorted=True
+
+Finished in 71.7 minutes.
+
+# Average execution time in milliseconds (main)
+
+## Random input
+
+| Array Size | Insertion | Bubble | Selection | Merge | Quick | Heap |
+|---:|---:|---:|---:|---:|---:|---:|
+| 100 | 0.12 | 0.22 | 0.12 | 0.08 | 0.04 | 0.08 |
+| 500 | 3.31 | 6.09 | 2.78 | 0.46 | 0.24 | 0.53 |
+| 1,000 | 12.54 | 27.27 | 12.56 | 1.01 | 0.57 | 1.27 |
+| 5,000 | 369.15 | 807.21 | 340.96 | 7.45 | 3.85 | 9.77 |
+| 10,000 | 1,417.48 | 3,202.12 | 1,336.31 | 17.26 | 7.60 | 20.95 |
+| 50,000 | 36,276.06 | 78,518.90 | 31,914.29 | 88.36 | 49.23 | 117.67 |
+| 100,000 | 137,112.00 | DNF | 126,385.53 | 185.80 | 99.11 | 246.97 |
+
+## Sorted input
+
+| Array Size | Insertion | Bubble | Selection | Merge | Quick | Heap |
+|---:|---:|---:|---:|---:|---:|---:|
+| 100 | 0.01 | 0.01 | 0.10 | 0.07 | 0.24 | 0.09 |
+| 500 | 0.03 | 0.02 | 2.73 | 0.43 | 6.01 | 0.57 |
+| 1,000 | 0.06 | 0.03 | 12.86 | 0.87 | Crash (RecursionError) | 1.51 |
+| 5,000 | 0.30 | 0.16 | 320.06 | 5.37 | Crash (RecursionError) | 8.74 |
+| 10,000 | 0.60 | 0.33 | 1,279.02 | 12.66 | Crash (RecursionError) | 21.16 |
+| 50,000 | 2.82 | 1.57 | 31,094.62 | 74.16 | Crash (RecursionError) | 117.79 |
+| 100,000 | 5.83 | 3.17 | 133,161.96 | 160.18 | Crash (RecursionError) | 252.46 |
+
+## Reverse input
+
+| Array Size | Insertion | Bubble | Selection | Merge | Quick | Heap |
+|---:|---:|---:|---:|---:|---:|---:|
+| 100 | 0.24 | 0.27 | 0.11 | 0.07 | 0.17 | 0.08 |
+| 500 | 6.23 | 8.33 | 3.15 | 0.48 | 4.65 | 0.58 |
+| 1,000 | 26.84 | 37.86 | 14.27 | 0.98 | Crash (RecursionError) | 1.35 |
+| 5,000 | 706.54 | 1,004.62 | 361.33 | 5.39 | Crash (RecursionError) | 7.66 |
+| 10,000 | 2,867.86 | 4,177.16 | 1,492.42 | 14.58 | Crash (RecursionError) | 19.09 |
+| 50,000 | 68,691.24 | 97,291.91 | 33,467.37 | 70.69 | Crash (RecursionError) | 109.88 |
+| 100,000 | 269,871.13 | DNF | 135,467.63 | 152.26 | Crash (RecursionError) | 228.19 |
+
